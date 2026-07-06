@@ -1,16 +1,16 @@
 :root {
-  --bg: #fbfaf7;
+  --bg: #f8fafc;
   --surface: #ffffff;
-  --surface-soft: #fff4e5;
-  --surface-muted: #f5f0e7;
+  --surface-soft: #f0efff;
+  --surface-muted: #f3f6fb;
   --ink: #121417;
   --ink-soft: #242831;
   --muted: #656b74;
-  --line: #e8dfd2;
-  --line-strong: #d8cbbb;
-  --brand: #ff9500;
-  --brand-strong: #d87500;
-  --brand-soft: #fff1d6;
+  --line: #dfe5ef;
+  --line-strong: #c7d0e2;
+  --brand: #2600ff;
+  --brand-strong: #1a00b3;
+  --brand-soft: #f0efff;
   --success: #12805c;
   --success-soft: #e7f6ef;
   --code: #111419;
@@ -71,7 +71,7 @@ img {
   position: sticky;
   top: 0;
   z-index: 10;
-  background: #fffdf9;
+  background: #ffffff;
   border-bottom: 1px solid var(--line);
 }
 
@@ -141,14 +141,14 @@ img {
 .nav-links .nav-cta {
   background: var(--brand);
   border: 1px solid var(--brand);
-  color: #111419;
+  color: #ffffff;
   font-weight: 780;
 }
 
 .nav-links .nav-cta:hover {
   background: var(--brand-strong);
   border-color: var(--brand-strong);
-  color: #111419;
+  color: #ffffff;
 }
 
 .hero {
@@ -157,7 +157,7 @@ img {
   display: grid;
   align-items: center;
   overflow: hidden;
-  background-color: var(--surface-soft);
+  background-color: #f8fafc;
   background-image: url("assets/llm-pulse-overview.png");
   background-size: min(840px, 66vw) auto;
   background-repeat: no-repeat;
@@ -170,7 +170,7 @@ img {
   content: "";
   position: absolute;
   inset: 0;
-  background: rgba(255, 250, 241, 0.9);
+  background: rgba(248, 250, 252, 0.9);
 }
 
 .hero-content {
@@ -262,12 +262,12 @@ h3 {
 
 .button.primary {
   background: var(--brand);
-  color: #111419;
+  color: #ffffff;
 }
 
 .button.primary:hover {
   background: var(--brand-strong);
-  color: #111419;
+  color: #ffffff;
 }
 
 .button.secondary {
@@ -420,7 +420,7 @@ h3 {
 }
 
 .product-strip a {
-  color: #ffb84d;
+  color: #c7d2fe;
   font-weight: 720;
   white-space: nowrap;
 }
@@ -478,7 +478,7 @@ td {
 
 th {
   color: var(--ink);
-  background: #fff8ec;
+  background: #f3f5ff;
   font-size: 0.88rem;
 }
 
@@ -492,10 +492,10 @@ pre {
 }
 
 code {
-  background: #fff2dc;
+  background: #eef2ff;
   border-radius: 6px;
   padding: 0.12rem 0.28rem;
-  color: #6d3f00;
+  color: #2600ff;
 }
 
 pre {
@@ -546,7 +546,7 @@ pre code {
 
 .method.post {
   background: var(--brand-soft);
-  color: #9a5a00;
+  color: var(--brand-strong);
 }
 
 .path {
@@ -562,13 +562,13 @@ pre code {
 
 .callout {
   background: var(--surface-soft);
-  border: 1px solid #f1cf9a;
+  border: 1px solid #c7d2fe;
   border-radius: 8px;
   padding: 1.1rem;
 }
 
 .callout strong {
-  color: #8a4f00;
+  color: var(--brand-strong);
 }
 
 .steps {
@@ -592,7 +592,7 @@ pre code {
   height: 34px;
   border-radius: 8px;
   background: var(--brand);
-  color: #111419;
+  color: #ffffff;
   display: grid;
   place-items: center;
   font-weight: 820;
@@ -635,7 +635,7 @@ pre code {
 }
 
 .site-footer a {
-  color: #ffb84d;
+  color: #c7d2fe;
 }
 
 @media (max-width: 860px) {
@@ -671,7 +671,7 @@ pre code {
   }
 
   .hero::before {
-    background: rgba(255, 250, 241, 0.93);
+    background: rgba(248, 250, 252, 0.93);
   }
 
   .hero-content {
