@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>LLM Pulse API and AI Search Guide</title>
+    <meta name="description" content="Public GitHub Pages guide for the LLM Pulse API, MCP access, AI search visibility, examples, and implementation workflows.">
+    <link rel="canonical" href="https://llm-pulse.github.io/">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <nav class="nav" aria-label="Primary navigation">
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true">LP</span>
+          <span>LLM Pulse Docs</span>
+        </a>
+        <div class="nav-links">
+          <a href="api.html">API</a>
+          <a href="ai-search-guide.html">AI Search Guide</a>
+          <a href="examples.html">Examples</a>
+          <a class="external" href="https://llmpulse.ai/">Website</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-label="LLM Pulse API and AI search guide">
+        <div class="hero-content">
+          <p class="eyebrow">Developer guide for AI visibility data</p>
+          <h1>LLM Pulse API and AI Search Guide</h1>
+          <p class="hero-copy">Build dashboards, automate reporting, connect AI assistants through MCP, and understand how brands appear across ChatGPT, Perplexity, Gemini, Google AI Overviews, and Google AI Mode.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="api.html">Explore the API</a>
+            <a class="button secondary" href="ai-search-guide.html">Read the guide</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-header">
+          <div>
+            <h2>What This Site Covers</h2>
+            <p>Short, public-facing documentation for people evaluating LLM Pulse or building on top of its AI visibility data.</p>
+          </div>
+          <a class="button secondary" href="https://llmpulse.ai/api-docs">Full in-app API docs</a>
+        </div>
+        <div class="grid three">
+          <article class="card media-card">
+            <img src="assets/api-access.png" alt="LLM Pulse API access screen with developer options">
+            <div class="card-body">
+              <h3>REST API</h3>
+              <p>Query mentions, citations, responses, recommendations, sentiment, source intelligence, Search Console data, webhooks, and reporting endpoints.</p>
+            </div>
+          </article>
+          <article class="card media-card">
+            <img src="assets/mcp.png" alt="LLM Pulse MCP integration screen">
+            <div class="card-body">
+              <h3>MCP for AI Assistants</h3>
+              <p>Connect ChatGPT, Claude, Gemini, Cursor, and other MCP-compatible clients through OAuth or a Scale+ API key for headless use.</p>
+            </div>
+          </article>
+          <article class="card media-card">
+            <img src="assets/citation-analysis.png" alt="LLM Pulse citation analysis view">
+            <div class="card-body">
+              <h3>AI Search Guide</h3>
+              <p>Understand answer engines, citations, query fan-out, brand mentions, and the practical habits that improve discoverability.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="band">
+        <div class="section">
+          <div class="grid two">
+            <article>
+              <h2>Start With The Right Surface</h2>
+              <p class="lead">LLM Pulse exposes the same visibility data in different ways. Pick the surface that matches the job.</p>
+              <div class="steps">
+                <div class="step">
+                  <div>
+                    <h3>Use REST for systems</h3>
+                    <p>REST is the best path for BI dashboards, internal tools, data warehouses, custom reporting, and automations that need predictable HTTP endpoints.</p>
+                  </div>
+                </div>
+                <div class="step">
+                  <div>
+                    <h3>Use MCP for assistants</h3>
+                    <p>MCP is the best path when a human wants to ask questions about live LLM Pulse data inside an AI assistant.</p>
+                  </div>
+                </div>
+                <div class="step">
+                  <div>
+                    <h3>Use the guide for strategy</h3>
+                    <p>The AI search guide explains what to measure, why citations matter, and how teams can turn visibility findings into better content.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+            <aside class="card soft">
+              <h3>Useful Links</h3>
+              <ul class="source-list">
+                <li><a href="https://llmpulse.ai/">LLM Pulse website</a></li>
+                <li><a href="https://llmpulse.ai/api-docs">Live API documentation</a></li>
+                <li><a href="https://llmpulse.ai/help-center/rest-api-overview">REST API overview</a></li>
+                <li><a href="https://llmpulse.ai/help-center/connect-your-ai-mcp">Connect your AI via MCP</a></li>
+                <li><a href="openapi.json">Download OpenAPI JSON</a></li>
+              </ul>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section class="section compact">
+        <div class="section-header">
+          <div>
+            <h2>Core Concepts</h2>
+            <p>LLM Pulse turns AI answer activity into measurable data that teams can monitor and improve.</p>
+          </div>
+        </div>
+        <div class="stat-row">
+          <div class="stat">
+            <strong>Mentions</strong>
+            <span>How often an AI answer names the brand.</span>
+          </div>
+          <div class="stat">
+            <strong>Citations</strong>
+            <span>Which URLs AI answers use as sources.</span>
+          </div>
+          <div class="stat">
+            <strong>Share</strong>
+            <span>How visibility compares against competitors.</span>
+          </div>
+          <div class="stat">
+            <strong>Sentiment</strong>
+            <span>Whether answers frame the brand positively.</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div>
+          <strong>LLM Pulse Docs</strong>
+          <div>Public GitHub Pages guide for API and AI search visibility.</div>
+        </div>
+        <div>
+          <a href="https://llmpulse.ai/">Website</a>
+          <span aria-hidden="true"> · </span>
+          <a href="https://llmpulse.ai/api-docs">API Docs</a>
+          <span aria-hidden="true"> · </span>
+          <a href="https://github.com/LLM-Pulse/LLM-Pulse.github.io">GitHub</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
